@@ -1,0 +1,125 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Arial", sans-serif;
+}
+
+body {
+  background: grey;
+  flex-wrap: wrap;
+}
+
+.logo:hover {
+  cursor: default;
+}
+
+header {
+  background: #2c3e50;
+  color: white;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+  padding: 5px;
+  color: white;
+}
+
+.nav a {
+  padding: 5px;
+  border-radius: 5px;
+}
+
+.nav a:hover {
+  background: #3b5063;
+}
+
+.nav li a {
+  text-decoration: none;
+  color: white;
+  list-style: none;
+  display: flex;
+}
+
+.sidebar {
+  width: 220px;
+  height: 255px;
+  background: white;
+  border-radius: 15px;
+  padding-top: 10px;
+  margin-top: 30px;
+  margin-left: 30px;
+}
+
+.sidebar div {
+  width: 150px;
+  height: 35px;
+  background: grey;
+  padding: 15px;
+  color: black;
+  border-radius: 5px;
+  text-align: left;
+  margin: 15px 30px 15px 30px;
+  margin-top: 20px;
+}
+
+.sidebar div:hover {
+  background: darkgrey;
+}
+
+.card {
+  position: relative;
+  display: inline-block;
+  width: 300px;
+  height: 170px;
+  background: white;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 15px;
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transform: translateY(-12px);
+}
+
+.card p {
+  color: rgb(118, 115, 115);
+}
+
+.card-footer button {
+  width: 60px;
+  height: 30px;
+  background: rgb(79, 136, 193);
+  color: white;
+  border-radius: 5px;
+  margin-left: 130px;
+  border: none;
+}
+
+.card-footer button:hover {
+  background: rgb(71, 117, 164);
+  cursor: pointer;
+}
+
+.wrapper {
+  position: relative;
+}
+
+@media (max-width: 700px) {
+  .logo {
+    font-size: 10px;
+    text-align: center;
+  }
+  .nav {
+    display: flex;
+    font-size: 10px;
+  }
+}
